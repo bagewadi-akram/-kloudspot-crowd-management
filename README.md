@@ -60,7 +60,7 @@ src/
 ### Installation
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/bagewadi-akram/-kloudspot-crowd-management
 cd kloudspot-crowd-management
 npm install
 ```

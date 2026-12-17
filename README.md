@@ -1,5 +1,9 @@
 # Kloudspot Crowd Management Dashboard
 
+## 🚀 Live Demo
+
+ [View Kloudspot Crowd Management](https://kloudspot-crowd-management-jkzi.netlify.app/login)
+
 A responsive crowd analytics dashboard built with React, Vite, and Material UI. The application provides site-based crowd analytics, occupancy visualizations, demographic insights, and visitor entry/exit records through REST API integration.
 
 ## Features
